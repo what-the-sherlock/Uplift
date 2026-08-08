@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/versions
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+mnemonic.txt
+secrets.json
+
+# Build output
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+*.tsbuildinfo
+
+# Hardhat / Solidity
+smart_contract/artifacts/
+smart_contract/cache/
+smart_contract/typechain/
+smart_contract/typechain-types/
+smart_contract/coverage/
+smart_contract/coverage.json
+smart_contract/deployments/
+gas-report.txt
+.openzeppelin/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Caches
+.cache/
+.parcel-cache/
+.eslintcache
+.npm
+
+# Testing
+coverage/
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Misc
+*.local
+tmp/
+temp/
